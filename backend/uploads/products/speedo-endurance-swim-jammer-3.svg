@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" role="img" aria-label="Speedo Endurance Swim Jammer">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f1f5f9"/>
+      <stop offset="1" stop-color="#dbeafe"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="900" height="900" fill="url(#g)"/>
+  <circle cx="710" cy="150" r="92" fill="#111827" opacity="0.16"/>
+  <circle cx="160" cy="740" r="120" fill="#2563eb" opacity="0.12"/>
+  <g filter="url(#shadow)">
+    <rect x="155" y="210" width="590" height="430" rx="34" fill="#ffffff"/>
+    <path d="M230 515 C310 430 360 442 438 478 C535 523 626 512 690 456 L708 505 C655 578 554 604 445 558 C366 525 319 524 254 590 Z" fill="#111827"/>
+    <path d="M262 590 L710 590 L690 638 L220 638 Z" fill="#111827"/>
+    <path d="M322 420 L410 320 L472 354 L382 462 Z" fill="#2563eb" opacity="0.9"/>
+    <circle cx="555" cy="406" r="42" fill="#e2e8f0"/>
+    <circle cx="555" cy="406" r="18" fill="#111827"/>
+  </g>
+  <text x="450" y="90" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#0f172a">Speedo</text>
+  <text x="450" y="735" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="800" fill="#0f172a">Speedo Endurance Swim Jammer</text>
+  <text x="450" y="782" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#475569">Ropa</text>
+</svg>
